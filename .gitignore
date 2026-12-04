@@ -1,0 +1,39 @@
+# Secrets & lokale Konfiguration
+.env
+.env.*
+!.env.example
+config.json
+
+# Python / Virtuelle Umgebungen
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# PyInstaller & Installer Build-Artefakte
+build/
+dist/
+*.spec
+
+# Generierte Audiodateien & Ausgabeordner
+output/
+Output/
+*.wav
+*.mp3
+*.pcm
+*.ogg
+*.flac
+*.m4a
+
+# IDE & OS-Dateien
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+*.tmp

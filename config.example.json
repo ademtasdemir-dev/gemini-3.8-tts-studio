@@ -1,0 +1,20 @@
+{
+  "api_key": "",
+  "model": "gemini-3.8-flash-tts",
+  "voice_mode": "prebuilt",
+  "prebuilt_voice": "Kore",
+  "selected_custom_voice_id": "",
+  "custom_voices": [
+    {
+      "name": "Meine geklonte Stimme",
+      "id": "voice_HIER_EIGENE_ID_EINTRAGEN"
+    }
+  ],
+  "language": "tr",
+  "last_preset": "Ruhig & Erzählend",
+  "custom_style": "calm, warm, storytelling tone, natural pauses, relaxed pace",
+  "output_dir": "",
+  "output_format": "wav",
+  "loudnorm_enabled": false,
+  "history": []
+}
